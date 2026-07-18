@@ -10,6 +10,13 @@ All three metadata files use mod version `0.1.0` and supported game version `1.1
 The synchronized public name is
 `IKUN「你干嘛～哎哟～」政治运动造反音效`.
 
+Public distribution:
+
+- Steam Workshop:
+  https://steamcommunity.com/sharedfiles/filedetails/?id=3766978348
+- GitHub Releases:
+  https://github.com/wmc54321/vic3-ikun-political-movements/releases
+
 ## Runtime payload
 
 The only runtime payload is:

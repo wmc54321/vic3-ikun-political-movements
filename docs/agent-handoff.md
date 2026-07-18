@@ -12,6 +12,9 @@ This is the first file a new agent or session should read.
 - Generated release archives: `release/` (ignored by git).
 - Publishing copy and checklist: `docs/workshop-description.md` and
   `docs/publishing.md`.
+- Steam Workshop item:
+  `https://steamcommunity.com/sharedfiles/filedetails/?id=3766978348`
+  (published item ID `3766978348`).
 - Machine-local paths: `.env.local` copied from `.env.example` (ignored).
 
 ## Generated binary

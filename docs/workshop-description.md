@@ -1,84 +1,105 @@
-# Steam Workshop Description Draft
+[h1]IKUN「你干嘛～哎哟～」政治运动造反音效[/h1]
 
-## 简体中文
+当政治运动进入造反状态时，把原版愤怒人群声替换成经典的 IKUN「你干嘛～哎哟～」音效。
 
-# IKUN「你干嘛～哎哟～」政治运动造反音效
+[h2]特点[/h2]
 
-当政治运动进入造反状态时，把原版愤怒人群声替换成经典的
-IKUN「你干嘛～哎哟～」音效。
+[list]
+[*]政治运动转为造反状态时自动播放
+[*]单个造反清晰，多个造反接近同时发生时会自然叠加得更厚重
+[*]不修改 GUI、事件、玩法规则或存档
+[*]可随时启用或停用
+[/list]
 
-特点：
+[b]模组版本：[/b]0.1.0
 
-- 政治运动转为造反状态时自动播放
-- 单个造反清晰，多个造反接近同时发生时会自然叠加得更厚重
-- 不修改 GUI、事件、玩法规则或存档
-- 可随时启用或停用
+[b]支持的游戏版本：[/b]Victoria 3 1.13.x
 
-版本：0.1.0
+[b]需要 DLC：[/b]无
 
-支持的游戏版本：Victoria 3 1.13.x
+[h1]⚠ 重要更新警告[/h1]
 
-需要 DLC：无
+[b]本模组覆盖完整的 Interface.bank，并与具体游戏版本强绑定。Victoria 3 更新后，本模组很有可能立即失效、恢复原版声音，或覆盖新版界面音效。
 
-[h1]重要更新警告[/h1]
+游戏更新后请先停用本模组，等到本页面明确标注支持新版后再启用。仅仅能够启动游戏不代表兼容。[/b]
 
-[b]本模组覆盖完整的 Interface.bank，并与具体游戏版本强绑定。Victoria 3
-更新后，本模组很有可能立即失效、恢复原版声音，或覆盖新版界面音效。
-游戏更新后请先停用本模组，等到本页面明确标注支持新版后再启用。仅仅能够
-启动游戏不代表兼容。[/b]
+[h2]兼容性[/h2]
 
-兼容性：与任何同样替换 `Interface.bank` 的界面音效模组冲突，加载顺序
-靠后的模组生效。音效变化不写入存档。
+[list]
+[*]与任何同样替换 Interface.bank 的界面音效模组冲突
+[*]同时启用冲突模组时，由加载顺序靠后的 Interface.bank 生效
+[*]音效变化不写入存档，可以随时启用或停用
+[/list]
 
-版权说明：项目原创脚本、文档、发布工具和原创封面采用 MIT License。
-IKUN 音效、相关表演、Victoria 3 原版 bank 及其他第三方内容不包含在
-MIT 授权内，权利归各自权利人所有。
+[h2]源码与问题反馈[/h2]
 
-这是非官方玩家作品，与 Paradox Interactive AB、Steam 或相关表演者
-无隶属、赞助或认可关系。
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766978348]Steam 创意工坊页面[/url]
 
-源码与问题反馈：<GITHUB_REPOSITORY_URL>
+[url=https://github.com/wmc54321/vic3-ikun-political-movements]GitHub 源码仓库[/url]
 
-## English
+[url=https://github.com/wmc54321/vic3-ikun-political-movements/releases/tag/v0.1.0]下载 GitHub Release v0.1.0[/url]
 
-# IKUN “What Are You Doing? Aiyo!” Revolutionary Movement Sound
+[url=https://github.com/wmc54321/vic3-ikun-political-movements/issues]报告问题[/url]
 
-Replaces the vanilla angry-crowd cue with the IKUN “What are you doing?
-Aiyo!” sound whenever a political movement becomes insurrectionary.
+[h2]版权说明[/h2]
 
-Features:
+项目原创脚本、文档、发布工具和原创封面采用 MIT License。
 
-- Triggers automatically when a political movement becomes insurrectionary
-- Clear for one revolt; naturally builds a heavier overlap when several revolt
-  cues fire close together
-- Does not modify GUI, events, gameplay rules, or saves
-- Safe to enable or disable between sessions
+IKUN 音效、相关表演、Victoria 3 原版 bank 及其他第三方内容不包含在 MIT 授权内，权利归各自权利人所有。
 
-Version: 0.1.0
+这是非官方玩家作品，与 Paradox Interactive AB、Steam 或相关表演者无隶属、赞助或认可关系。
 
-Supported game version: Victoria 3 1.13.x
+[hr][/hr]
 
-Required DLC: None
+[h1]English[/h1]
 
-[h1]Important update warning[/h1]
+[h1]IKUN “What Are You Doing? Aiyo!” Revolutionary Movement Sound[/h1]
 
-[b]This mod replaces the complete Interface.bank and is tightly coupled to a
-specific Victoria 3 build. A game update is very likely to break the mod,
-restore the vanilla sound, or make it override newly updated UI audio. Disable
-the mod after every game update and do not re-enable it until this page
-explicitly lists support for that version. Being able to launch the game does
-not prove compatibility.[/b]
+Replaces the vanilla angry-crowd cue with the IKUN “What are you doing? Aiyo!” sound whenever a political movement becomes insurrectionary.
 
-Compatibility: conflicts with every other mod that replaces `Interface.bank`.
-The last-loaded bank wins. The sound change is not stored in save games.
+[h2]Features[/h2]
 
-Copyright: original scripts, documentation, release tooling, and original
-cover artwork are MIT-licensed. The IKUN recording and performance, the
-Victoria 3 bank, and all other third-party material are excluded from that
-license and remain the property of their respective owners.
+[list]
+[*]Triggers automatically when a political movement becomes insurrectionary
+[*]Clear for one revolt; naturally builds a heavier overlap when several revolt cues fire close together
+[*]Does not modify GUI, events, gameplay rules, or saves
+[*]Safe to enable or disable between sessions
+[/list]
 
-This unofficial fan modification is not affiliated with, sponsored by, or
-endorsed by Paradox Interactive AB, Steam, or the performer associated with
-the source recording.
+[b]Mod version:[/b] 0.1.0
 
-Source and issue tracker: <GITHUB_REPOSITORY_URL>
+[b]Supported game version:[/b] Victoria 3 1.13.x
+
+[b]Required DLC:[/b] None
+
+[h1]⚠ Important update warning[/h1]
+
+[b]This mod replaces the complete Interface.bank and is tightly coupled to a specific Victoria 3 build. A game update is very likely to break the mod, restore the vanilla sound, or make it override newly updated UI audio.
+
+Disable the mod after every game update and do not re-enable it until this page explicitly lists support for that version. Being able to launch the game does not prove compatibility.[/b]
+
+[h2]Compatibility[/h2]
+
+[list]
+[*]Conflicts with every other mod that replaces Interface.bank
+[*]When conflicting mods are enabled together, the last-loaded Interface.bank wins
+[*]The sound change is not stored in save games and can be enabled or disabled safely
+[/list]
+
+[h2]Source and support[/h2]
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766978348]Steam Workshop page[/url]
+
+[url=https://github.com/wmc54321/vic3-ikun-political-movements]GitHub source repository[/url]
+
+[url=https://github.com/wmc54321/vic3-ikun-political-movements/releases/tag/v0.1.0]Download GitHub Release v0.1.0[/url]
+
+[url=https://github.com/wmc54321/vic3-ikun-political-movements/issues]Report an issue[/url]
+
+[h2]Copyright[/h2]
+
+Original scripts, documentation, release tooling, and original cover artwork are MIT-licensed.
+
+The IKUN recording and performance, the Victoria 3 bank, and all other third-party material are excluded from that license and remain the property of their respective owners.
+
+This unofficial fan modification is not affiliated with, sponsored by, or endorsed by Paradox Interactive AB, Steam, or the performer associated with the source recording.

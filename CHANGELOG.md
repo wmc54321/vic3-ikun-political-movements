@@ -6,6 +6,7 @@
 - Renamed the mod to `IKUN「你干嘛～哎哟～」政治运动造反音效`.
 - Added launcher thumbnails, complete metadata, publishing documentation,
   compatibility warnings, licensing, and reproducible rebuild instructions.
+- Published on Steam Workshop as item `3766978348`.
 - Replaced the four vanilla angry-crowd layers with quieter, staggered,
   slightly speed-shifted IKUN variants so simultaneous revolts build a heavier
   overlap.
