@@ -2,6 +2,12 @@
 
 《维多利亚3》音效模组：当政治运动进入叛乱状态、地图上出现革命运动标记时，将原版愤怒人群音效替换成 IKUN“你干嘛～哎哟～”音效。
 
+[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3766978348)
+·
+[GitHub Releases](https://github.com/wmc54321/vic3-ikun-political-movements/releases)
+·
+[问题反馈](https://github.com/wmc54321/vic3-ikun-political-movements/issues)
+
 ## 支持版本
 
 - Victoria 3 1.13.*
@@ -24,7 +30,11 @@
 
 ### 发布包
 
-运行 `tools/build_release.ps1`，使用生成的：
+推荐通过
+[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3766978348)
+订阅。手动安装可从
+[GitHub Releases](https://github.com/wmc54321/vic3-ikun-political-movements/releases)
+下载，或运行 `tools/build_release.ps1` 生成：
 
 `release/ikun_political_movement_sound-v0.1.0.zip`
 

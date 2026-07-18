@@ -39,20 +39,26 @@ development snapshots; recommend the packaged zip for manual installation.
 
 ## Steam Workshop
 
+Published item:
+
+- URL: https://steamcommunity.com/sharedfiles/filedetails/?id=3766978348
+- Published item ID: `3766978348`
+
 Publish the local mod whose content root is
 `mod/ikun_political_movement_sound`; never upload the repository root.
 
 - Use `mod/ikun_political_movement_sound/thumbnail.png` as the cover.
-- Paste and customize `docs/workshop-description.md`.
-- Replace `<GITHUB_REPOSITORY_URL>` only after the public repository exists.
+- Paste `docs/workshop-description.md`; it is maintained as ready-to-paste
+  Steam BBCode with the public GitHub and Workshop links already filled in.
 - Select the Sound tag.
 - Initially use restricted visibility and test subscribe/update behavior.
 - Test after removing or disabling the development copy to prove the
   subscription contains the correct payload.
 - Accept the Steam Workshop Legal Agreement and make the item public.
 
-Steam's published item ID belongs in launcher-managed local metadata only.
-Never commit credentials, absolute paths, Steam session data, or `.env.local`.
+The public item ID and URL may be documented, but launcher-managed upload
+metadata belongs outside version control. Never commit credentials, absolute
+paths, Steam session data, or `.env.local`.
 
 ## Updating an existing release
 
