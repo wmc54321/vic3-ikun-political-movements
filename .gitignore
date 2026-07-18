@@ -1,0 +1,5 @@
+work/
+release/
+work/
+.env.local
+*.log

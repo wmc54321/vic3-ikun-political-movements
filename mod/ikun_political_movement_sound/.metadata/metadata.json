@@ -1,0 +1,14 @@
+{
+  "name": "IKUN「你干嘛～哎哟～」政治运动造反音效",
+  "id": "ikun_political_movement_sound",
+  "version": "0.1.0",
+  "supported_game_version": "1.13.*",
+  "short_description": "将政治运动进入造反状态时的原版人群声替换为 IKUN「你干嘛～哎哟～」音效。",
+  "tags": [
+    "Sound"
+  ],
+  "relationships": [],
+  "game_custom_data": {
+    "multiplayer_synchronized": true
+  }
+}
